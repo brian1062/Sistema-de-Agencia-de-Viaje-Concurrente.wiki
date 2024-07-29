@@ -32,18 +32,19 @@
 
 	```bash
 	git add .
-	git commit -m "Implementa nueva funcionalidad"
+	git commit -S -m "Implementa nueva funcionalidad"
 	```
+     **Nota**: Asegúrate de tener configurada tu clave GPG para firmar los commits. Puedes seguir [estas instrucciones](https://docs.github.com/es/authentication/managing-commit-signature-verification/signing-commits "estas instrucciones") para configurar la firma de commits en GitHub.
 
 4. **Actualizar la Rama 'dev' y Hacer un Rebase**
 
     * Asegurarse de que la rama dev esté actualizada antes de fusionar los cambios.
 
 	```bash
-		git checkout dev
-		git pull origin dev
-		git checkout feature/nueva-funcionalidad
-		git rebase dev
+	git checkout dev
+	git pull origin dev
+	git checkout feature/nueva-funcionalidad
+	git rebase dev
 	```
 
 5. **Crear un Pull Request a dev**
